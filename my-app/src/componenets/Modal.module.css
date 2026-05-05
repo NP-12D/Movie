@@ -36,6 +36,7 @@
     background-color: rgb(76, 175, 80);
     margin: auto;
     transition: all 0.5s;
+    cursor: pointer;
 }
 .modal button:hover{
  
