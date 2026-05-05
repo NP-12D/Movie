@@ -1,0 +1,76 @@
+.card {
+  padding: 8px;
+  min-height: 490px;
+  padding: 8px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  cursor: pointer;
+}
+.card h2.card2 h2 {
+  font-size: 19px;
+  margin-block: 8px;
+}
+.card p,
+.card2 p {
+  font-size: 14.5px;
+  color: #555;
+  margin: 4px 0px;
+}
+.card button,
+.card2 button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+  width: 100%;
+  transition: all 0.5s;
+}
+.card button:hover,
+.card2 button:hover{
+    background-color: #014d9f ;
+    color: rgb(254, 253, 253);
+    
+}
+.card img {
+  width: 100%;
+   min-height: 349px;
+   object-fit: cover;
+}
+.card2 {
+  justify-content: space-between;
+  display: flex;
+  max-height: 100px;
+  padding: 8px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  align-items: center;
+  cursor: pointer;
+}
+.card2 img {
+  width: 50px;
+ 
+}
+.card2 .forrow {
+  display: flex;
+  gap: 20px;
+}
+.card2 button {
+  width: fit-content;
+  height: fit-content;
+}
+.card:hover,.card:hover{
+transform: scale(1.02);
+}
+.card,.card2{
+    transition: all 0.5s;
+}

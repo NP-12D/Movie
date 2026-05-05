@@ -1,0 +1,17 @@
+.row {
+  padding-inline: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 250px);
+  justify-content: center;
+
+  gap: 16px;
+}
+
+.collumn {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: 16px;
+  gap: 16px;
+}
